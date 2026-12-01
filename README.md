@@ -1,5 +1,10 @@
 # Nó-de-monitoramento-industrial
 
+[![ESP-IDF](https://img.shields.io/badge/ESP--IDF-v6.1.1-red.svg)](https://docs.espressif.com/projects/esp-idf/en/v6.1.1/esp32/)
+[![GustavianWifi](https://img.shields.io/badge/GustavianWifi-purple.svg)](https://docs.espressif.com/projects/esp-idf/en/v6.1.1/esp32/)
+[![Language](https://img.shields.io/badge/Language-C%20%7C%20FreeRTOS-orange.svg)](https://www.freertos.org/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
+
 **Status:** em desenvolvimento (fase de estruturação)
 
 Documentação: [Escopo e requisitos](escopo_e_requisitos.md)
