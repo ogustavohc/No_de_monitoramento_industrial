@@ -1,0 +1,5 @@
+dependencies:
+  gustavianWifi:
+    git: https://github.com/GustavoH620/GustavianWifi.git
+    path: components/GustavianWifi
+  espressif/cjson: ^1.7.19~2

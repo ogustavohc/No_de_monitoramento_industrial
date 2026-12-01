@@ -1,0 +1,29 @@
+dependencies:
+  espressif/cjson:
+    component_hash: e788323270d90738662d66fffa910bfe1fba019bba087f01557e70c40485b469
+    dependencies:
+    - name: idf
+      require: private
+      version: '>=5.0'
+    source:
+      registry_url: https://components.espressif.com/
+      type: service
+    version: 1.7.19~2
+  gustavianWifi:
+    component_hash: 446142c7c3d5feb5025fe7a850f329b19cc479da38c7d3b2d23a3d5ebdd7c012
+    dependencies: []
+    source:
+      git: https://github.com/GustavoH620/GustavianWifi.git
+      path: components/GustavianWifi
+      type: git
+    version: 6122f1282352b76f4dd69ab1850393b552576e9a
+  idf:
+    source:
+      type: idf
+    version: 6.1.1
+direct_dependencies:
+- espressif/cjson
+- gustavianWifi
+manifest_hash: f921b925f2a9f22da963aabd3bdf74db8f4a07b10423b3102c6cbd8c487d893c
+target: esp32
+version: 3.0.0
