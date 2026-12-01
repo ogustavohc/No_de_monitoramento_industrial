@@ -7,7 +7,7 @@
 
 **Status:** em desenvolvimento (fase de estruturação)
 
-Documentação: [Escopo e requisitos](escopo_e_requisitos.md)
+Documentação: [Escopo e requisitos](docs/escopo_e_requisitos.md)
 
 Nó de monitoramento industrial baseado em ESP32 (ESP-IDF e FreeRTOS). Um projeto que visa a criação de um aparelho de monitoramento que mede temperatura, vibração e corrente no local que está instalado, e se comunicar com outros dispositivos via ModBus RTU/RS-485 para então transmitir os dados a tópicos MQTT que serão disponibilizados via um dashboard feito com NODE-RED para o usuário.
 
